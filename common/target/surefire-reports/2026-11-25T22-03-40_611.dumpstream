@@ -1,0 +1,5 @@
+# Created at 2026-11-25T22:03:41.286
+Boot Manifest-JAR contains absolute paths in classpath 'd:\Naveen\Samples\movie-booking-system\common\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

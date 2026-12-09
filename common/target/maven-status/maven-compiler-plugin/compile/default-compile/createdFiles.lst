@@ -1,0 +1,6 @@
+com\movie\booking\common\PaymentRequest.class
+com\movie\booking\common\CommonApplication.class
+com\movie\booking\common\enums\PaymentMethod.class
+com\movie\booking\common\enums\BookingStatus.class
+com\movie\booking\common\ApiResponse.class
+com\movie\booking\common\enums\SeatType.class
